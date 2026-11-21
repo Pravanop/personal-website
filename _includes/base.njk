@@ -10,9 +10,8 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{ description or 'The creative notebook of Pravan Omprakash—photography, sketches, writing, and small experiments.' }}">
+  {% include "seo.njk" %}
   <meta name="theme-color" content="#09090b">
-  <title>{% if title == 'Pravan Omprakash' %}Pravan Omprakash — Creative Notebook{% else %}{{ title }} — Pravan Omprakash{% endif %}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">

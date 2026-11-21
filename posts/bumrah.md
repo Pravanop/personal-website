@@ -1,4 +1,5 @@
 ---
+seoDescription: "A personal appreciation of Jasprit Bumrah’s bowling, exploring 174 deliveries, variations, and decisive moments in the 2026 T20 World Cup."
 title: "174 freakish, insane, and magical deliveries to win a World Cup"
 date: 2026-03-10
 tags: [writing, cricket]

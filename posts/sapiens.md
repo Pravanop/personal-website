@@ -1,4 +1,5 @@
 ---
+seoDescription: "Pravan Omprakash reflects on Yuval Noah Harari’s Sapiens, the power of shared fiction, and the stories that bind human societies together."
 title: "My thoughts on Yuval Noah Harari's 'Sapiens'"
 date: 2021-09-04
 tags: [writing, thoughts, Sapiens]

@@ -1,4 +1,5 @@
 ---
+seoDescription: "Reflections on Hermann Hesse’s Siddhartha: the search for the self, the limits of teaching, and the paradoxes of finding wisdom through life."
 title: "My Thoughts on Herman Hesse's 'Siddhartha'"
 date: 2021-10-04
 tags: [writing, thoughts]

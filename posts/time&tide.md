@@ -1,4 +1,5 @@
 ---
+seoDescription: "Memories of the NIT-K beach: waves, sunsets, student life, and a reflection on slowing down amid the rush of deadlines and ambition."
 title: "Time and Tide"
 date: 2020-11-16
 tags: [writing, thoughts, nostalgia]

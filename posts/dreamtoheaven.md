@@ -1,4 +1,5 @@
 ---
+seoDescription: "Read the opening act of A Dream to Heaven, an original play by Pravan Omprakash inspired by Shakespeare’s language, poetry, and drama."
 title: "Dream To Heaven"
 date: 2019-10-10
 tags: [writing, play, shakespeare]

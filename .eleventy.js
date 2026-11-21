@@ -1,9 +1,13 @@
+const site = require("./_data/site.json");
 const { DateTime } = require("luxon");
 
 module.exports = function (eleventyConfig) {
   // Keep generated output and working documents out of Eleventy's input graph.
   eleventyConfig.ignores.add("_site/**");
   eleventyConfig.ignores.add("posts_docx/**");
+
+  // Input must first pass through Eleventy's url filter to apply pathPrefix once.
+  eleventyConfig.addNunjucksFilter("absoluteUrl", value => new URL(value, site.origin).href);
 
   // Copy assets (images, CSS, etc.)
   eleventyConfig.addPassthroughCopy("assets");
@@ -31,7 +35,7 @@ module.exports = function (eleventyConfig) {
       includes: "_includes",
       output: "_site",
     },
-    pathPrefix: "/personal-website/", // 👈 add your repo name here
+    pathPrefix: site.pathPrefix,
     templateFormats: ["md", "njk", "html"],
     markdownTemplateEngine: "njk",
     htmlTemplateEngine: "njk",
