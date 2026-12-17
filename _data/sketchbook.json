@@ -1,104 +1,204 @@
 [
   {
-    "title": "Saving Earth",
-    "image": "/assets/images/Saving Earth.jpg",
-    "medium": "Digital Art",
-    "year": "2025"
-  },
-{
-    "title": "The Teacher",
-    "image": "/assets/images/buddha.jpg",
-    "medium": "Digital Art",
-    "year": "2025"
-  },
-  {
-    "title": "Churn",
-    "image": "/assets/images/Churn.jpeg",
-    "medium": "Digital Art",
-    "year": "2025"
-  },
-  {
-    "title": "Sarathy",
-    "image": "/assets/images/Sarathy.jpg",
-    "medium": "Digital Art",
-    "year": "2026"
-  },
-  {
-    "title": "Parashu",
-    "image": "/assets/images/Parashu.jpg",
-    "medium": "Digital Art",
-    "year": "2025"
-  },
-  {
-    "title": "Agnilochana",
-    "image": "/assets/images/Man & beast.jpg",
-    "medium": "Digital Art",
-    "year": "2025"
-  },
-  {
-    "title": "#10",
-    "image": "/assets/images/10.jpg",
-    "medium": "Digital Art",
-    "year": "2026"
-  },
-  {
-    "title": "Deluge",
-    "image": "/assets/images/Deluge.jpg",
-    "medium": "Digital Art",
-    "year": "2025"
-  },
-  {
-    "title": "GOAT",
-    "image": "/assets/images/GOAT.jpg",
-    "medium": "LEGO art",
-    "year": "2025"
-  },
-  {
-    "title": "Godfather",
-    "image": "/assets/images/godfather.jpg",
-    "medium": "LEGO mosaic",
-    "year": "2026"
-  },
-  {
-    "title": "Frogs of Spring",
-    "image": "/assets/images/frogs.jpg",
-    "medium": "LEGO art",
-    "year": "2026"
-  },
-  {
-    "title": "Lost",
-    "image": "/assets/images/lost.jpeg",
-    "medium": "Pencil on Paper",
-    "year": "2024"
-  },
-   {
-    "title": "Blender 101",
-    "image": "/assets/images/blenderdoughnut.png",
-    "medium": "3D render",
-    "year": "2024"
+    "id": "dashavatar",
+    "name": "Dashavatar",
+    "works": [
+      {
+        "number": "01",
+        "title": "Flood",
+        "caption": "Matsya Avataram. \nA horned fish brings the vital remnants of an old world into a new tradition. I style the work like a cave painting, simplistic but stark.",
+        "mount": "np",
+        "alt": "A golden fish and a boat circle one another in a curling wave.",
+        "image": "/assets/art/dashavatar/01.webp",
+        "sourceHash": "c485caa443d85eddf2ec3d966f2819f764dac1c330a98faa440d1bbb89df1002"
+      },
+      {
+        "number": "02",
+        "title": "Churn",
+        "caption": "Kurma Avataram.\nThe churning of the ever-giving ocean by the Gods and Demons leading to many gifts and eventually the nectar of immortality. For this piece, I went for a symbolic style, abstract but geometric.",
+        "mount": "np",
+        "alt": "Two rows of figures pull in opposite directions around a swirling blue centre.",
+        "image": "/assets/art/dashavatar/02.webp",
+        "sourceHash": "9e0789dcab14fe51ba4cfb024c0f8304474860b706459b8e70e81909e4f39af6"
+      },
+      {
+        "number": "03",
+        "title": "Saving Earth",
+        "caption": "Varaha Avataram.\nWhen Mother Earth is kidnapped by Hiranyaksha, Lord Vishnu takes the form of a boar and dives into the ocean. I emulate the famous stone sculptures of deities in old Indian temples.",
+        "mount": "np",
+        "alt": "A boar-headed figure carries the earth within an intricately patterned arch.",
+        "image": "/assets/art/dashavatar/03.webp",
+        "sourceHash": "8a3bde46208374cb5d9e944b50a89542fa17e3e299ad2ca4b8fcf560b7212425"
+      },
+      {
+        "number": "04",
+        "title": "Half Man, Half Beast",
+        "caption": "Narasimha Avataram.\nNeither day nor night. Neither inside nor outside. Neither on the ground or in the air. Neither man or beast. The furious incarnation of a Half man-Half lion is drawn with traditional Kalamkari colors and Bharatnatyam-esque pose depicts the killing of Hiranyakashipu.",
+        "mount": "np",
+        "alt": "A lion’s face looks out from a vermilion field, framed by layers of blue ornament.",
+        "image": "/assets/art/dashavatar/04.webp",
+        "sourceHash": "ea4d51f59ef6436f98063ea5080f670305d7e52ff73106d586fd739501702438"
+      },
+      {
+        "number": "08",
+        "title": "Charioteer",
+        "caption": "Krishna Avataram.\nLord Krishna delivers the Bhagavad Gita to a desolate Arjuna. I always wanted to use a cartoon/anime style for this scene, invoking a mix of static and dynamic dramatism to the scene.",
+        "mount": "np",
+        "alt": "A red border encloses a charcoal-grey scene of a chariot and its horses.",
+        "image": "/assets/art/dashavatar/08.webp",
+        "sourceHash": "a1b51a52811f01b714cc9d5f5495ffa5beb1339e744537a520a5f29db75ae904"
+      },
+      {
+        "number": "09",
+        "title": "The Teacher",
+        "caption": "Buddha Avataram.\nI have always been a fan of Picasso, and the cubist style can portray a lot through simple composition. I depict a calm Gautama Buddha smiling through a chaotic frame, bringing peace through chaos.",
+        "mount": "np",
+        "alt": "A face and a raised hand emerge from overlapping planes of amber and violet.",
+        "image": "/assets/art/dashavatar/09.webp",
+        "sourceHash": "f7b6c24fcc6cdf86db534302343e004e18d051ceeecfbf9342285d9707a600fd"
+      },
+      {
+        "number": "10",
+        "title": "#10",
+        "caption": "Kalki Avataram.\nThe futuristic Avatar, the final incarnation, carrying a flaming sword, mounted on a white horse will extinguish the demon Kali, bringing the end of the Kali yuga.",
+        "mount": "np",
+        "alt": "A white horse leaps across a blue field beneath a rider in red.",
+        "image": "/assets/art/dashavatar/10.webp",
+        "sourceHash": "dc31a85c34e4f4e58675c4847a5a69f4ba55f40867edce0db5891aedfa84a44e"
+      }
+    ]
   },
   {
-    "title": "I Am Become Death",
-    "image": "/assets/images/oppie.jpeg",
-    "medium": "Digital Sketch",
-    "year": "2023"
+    "id": "semi-realistic",
+    "name": "Semi-Realism",
+    "works": [
+      {
+        "number": "01",
+        "title": "007",
+        "caption": "On of my favorite James Bond movies, bringing an end to an incredible era of Bond movies.",
+        "mount": "np",
+        "alt": "The hands of a dark watch cut across the words “No Time to Die.”",
+        "image": "/assets/art/semi-realistic/01.webp",
+        "sourceHash": "0a36d817a8b3ccd5d2c9647d293faa6c45ad5d97c1c54b496f40b69ff7ef7db3"
+      },
+      {
+        "number": "02",
+        "title": "Need for Speed",
+        "caption": "The rush of watching F1 and feeling the force of high-speed racing.",
+        "mount": "np",
+        "alt": "A race car cuts through a cloud of dust against streaks of red.",
+        "image": "/assets/art/semi-realistic/02.webp",
+        "sourceHash": "0b228c812f9ce076945e3b8430c2e246390feb2690f048d6546b826454fbc47e"
+      },
+      {
+        "number": "03",
+        "title": "Rug",
+        "caption": "A folded traditional Persian Carpet.",
+        "mount": "np",
+        "alt": "A central medallion and a worn red field sit inside a repeating golden border.",
+        "image": "/assets/art/semi-realistic/03.webp",
+        "sourceHash": "82df605a3a10b03470d2fabc1ac5b9b531538c83efc50af11cf5aaabb49192f8"
+      },
+      {
+        "number": "04",
+        "title": "Oppie",
+        "caption": "Oppenheimer’s deathly stare into his abyss.",
+        "mount": "np",
+        "alt": "A single eye catches the light beneath the brim of a dark hat.",
+        "image": "/assets/art/semi-realistic/04.webp",
+        "sourceHash": "b51989c566d1d217b3f32d490633ecbc45ac8a2bf0f114d045193277fd206de3"
+      }
+    ],
+    "sourceFolder": "Semi-Realism"
   },
   {
-    "title": "The Yellow Flash",
-    "image": "/assets/images/Minato.jpeg",
-    "medium": "Pencil on Paper",
-    "year": "2021"
+    "id": "japanese-inspired",
+    "name": "Japanese-inspired",
+    "works": [
+      {
+        "number": "01",
+        "title": "Samurai",
+        "caption": "A dragon coils against the grave of a vanquished swordsman.",
+        "mount": "np",
+        "alt": "A dragon coils against a striped red sun above a solitary swordsman.",
+        "image": "/assets/art/japanese-inspired/01.webp",
+        "sourceHash": "e6277d3ce20b44f00fe6ab5199ad21ee09eafe6aaba610f36aeaedd553acd359"
+      },
+      {
+        "number": "02",
+        "title": "Oni",
+        "caption": "My take on the fierce Japanese demon, The Oni.",
+        "mount": "np",
+        "alt": "A horned figure grips a green club against a deep red disc.",
+        "image": "/assets/art/japanese-inspired/02.webp",
+        "sourceHash": "948d1ec2cb42df6011fc4aef7985740fa0bf3d74301fcd50e0a24bbe78cb4e13"
+      }
+    ]
   },
   {
-    "title": "Tintin",
-    "image": "/assets/images/tintin.jpeg",
-    "medium": "Digital Art",
-    "year": "2023"
+    "id": "toon",
+    "name": "Toon",
+    "works": [
+      {
+        "number": "01",
+        "title": "Work Life",
+        "caption": "A relatable meme with one of my favorite comic characters",
+        "mount": "np",
+        "alt": "Captain Haddock has had a long week. Tintin reminds him it’s Wednesday.",
+        "image": "/assets/art/toon/01.webp",
+        "sourceHash": "fa591512d5264e909b1029ce63f3fb316404acc80db6af66d2bec04f6083db63"
+      },
+      {
+        "number": "02",
+        "title": "Ozymandias",
+        "caption": "Two vast and trunkless legs of stone stand in the desert….\nThe poem by Percy Bysshe Shelley has always kept me cognizant of the futility of legacy.",
+        "mount": "np",
+        "alt": "Two stone legs stand above a boast carved into a pedestal, surrounded by empty sand.",
+        "image": "/assets/art/toon/02.webp",
+        "sourceHash": "1329dd94f13b6a3dc6e268d80a8c2c72de999cc9efe4c2983de9bdb19e2fc9f2"
+      },
+      {
+        "number": "03",
+        "title": "A Smack of Jellyfish",
+        "caption": "A few pale blue bells, a tangle of red ribbons, and all that black water. Sometimes I just feel like drawing something pretty.",
+        "mount": "np",
+        "alt": "Four pale blue jellyfish with long red and white tentacles against black.",
+        "image": "/assets/art/toon/03.webp",
+        "sourceHash": "9cf28b165dd7d57c6f8d496f192631981f31f4856f40140768afd90658fd10d4"
+      },
+      {
+        "number": "04",
+        "title": "The Yellow Flash",
+        "caption": "One of the coolest characters from my favorite Anime show, Naruto. The fourth Hokage, Minato Namikaze",
+        "mount": "np",
+        "alt": "A pencil portrait pairs a spiky silhouette with a high collar and a spiral emblem.",
+        "image": "/assets/art/toon/04.webp",
+        "sourceHash": "4fb2caaaf62e318fb2a9b07c917ec278fa0556a5a817c9e3718198b716ff25f9"
+      }
+    ]
   },
   {
-    "title": "The Killing Joke",
-    "image": "/assets/images/The Killing Joke.jpg",
-    "medium": "Pencil on Paper",
-    "year": "2019"
+    "id": "traditional",
+    "name": "Traditional",
+    "works": [
+      {
+        "number": "01",
+        "title": "Vrindavan",
+        "caption": "A traditional Tree of Life inspired by Indian folk art, depicting Radha and the animals dancing to Lord Krishna’s tunes.",
+        "mount": "np",
+        "alt": "Two figures shelter beneath a spreading tree filled with birds and leaves.",
+        "image": "/assets/art/traditional/01.webp",
+        "sourceHash": "184ae6354fd2d2b58a7916671efae0eca5c8b85aafccbed9dcb8e2dde6407dd6"
+      },
+      {
+        "number": "02",
+        "title": "Mandala Watch",
+        "caption": "A Mandala inspired watch face, encrusted with gems and jewels.",
+        "mount": "np",
+        "alt": "A watch face takes shape in concentric rings of coloured patterns.",
+        "image": "/assets/art/traditional/02.webp",
+        "sourceHash": "a51724e47ff063d7e700e9609651175b45def8e47ee912cdc2ad9e42c9f0e9b9"
+      }
+    ]
   }
 ]

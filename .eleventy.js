@@ -6,11 +6,17 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.ignores.add("_site/**");
   eleventyConfig.ignores.add("posts_docx/**");
 
+  eleventyConfig.ignores.add(".gallery-preview/**");
+
   // Input must first pass through Eleventy's url filter to apply pathPrefix once.
   eleventyConfig.addNunjucksFilter("absoluteUrl", value => new URL(value, site.origin).href);
 
   // Copy assets (images, CSS, etc.)
-  eleventyConfig.addPassthroughCopy("assets");
+  // The sketchbook source folders contain print files. Publish only web exports.
+  eleventyConfig.addPassthroughCopy("assets/images/*.*");
+  eleventyConfig.addPassthroughCopy("assets/css");
+  eleventyConfig.addPassthroughCopy("assets/art");
+  eleventyConfig.addPassthroughCopy("assets/js");
 
   // Add a date filter for readable post dates
   eleventyConfig.addNunjucksGlobal("now", new Date());

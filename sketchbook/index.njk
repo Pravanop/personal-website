@@ -1,25 +1,38 @@
 ---
 title: Sketchbook
 layout: base.njk
-description: "Drawings, digital studies, and visual experiments by Pravan Omprakash."
+description: "Explore Pravan Omprakash’s art collections, from Dashavatar and Japanese-inspired illustrations to cartoons, portraits and traditional art."
 ---
-
-<section class="page-shell gallery-page">
-  <header class="page-intro">
-    <p class="eyebrow">Sketchbook</p>
-    <h1>Studies in line, color and <em>curiosity.</em></h1>
-    <p>Finished pieces, unfinished questions, and visual experiments made along the way.</p>
+<link rel="stylesheet" href="{{ '/assets/css/exhibition.css' | url }}">
+<section class="exhibition" aria-labelledby="art-title">
+  <header class="art-index">
+    <h1 id="art-title">Sketchbook</h1>
+    <nav aria-label="Art collections">
+      {% for group in sketchbook %}
+      <a href="#{{ group.id }}">{{ group.name }}</a>
+      {% endfor %}
+    </nav>
   </header>
-
-  <div class="masonry-grid sketch-grid">
-    {% for art in sketchbook %}
-    <figure class="gallery-card sketch-card">
-      <button class="gallery-trigger" type="button" data-caption="{{ art.title }} — {{ art.medium }}">
-        <img src="{{ art.image | url }}" alt="{{ art.title }}" loading="lazy">
-        <span class="art-overlay"><strong>{{ art.title }}</strong><small>{{ art.medium }}</small></span>
+  {% for group in sketchbook %}
+  <section class="room" id="{{ group.id }}" aria-label="{{ group.name }}" aria-roledescription="carousel">
+    {% for art in group.works %}
+    <figure class="piece">
+      <button class="frame gallery-trigger" data-mount="{{ art.mount }}" data-caption="{{ art.title | escape }} — {{ group.name }}" aria-label="Enlarge {{ art.title | escape }}">
+        <img src="{{ art.image | url }}" alt="{{ art.alt | escape }}" {% if not loop.first or group.id != 'dashavatar' %}loading="lazy"{% endif %}>
       </button>
-      <figcaption><strong>{{ art.title }}</strong><span>{{ art.medium }}</span></figcaption>
+      <figcaption>
+        <span>{{ group.name }} &nbsp; / &nbsp; {{ art.number }}</span>
+        <h2>{{ art.title | escape }}</h2>
+        <p>{{ art.caption | escape }}</p>
+      </figcaption>
     </figure>
     {% endfor %}
+  </section>
+  {% endfor %}
+  <div class="art-controls" hidden>
+    <button aria-label="Previous artwork">←</button>
+    <output aria-live="polite"></output>
+    <button aria-label="Next artwork">→</button>
   </div>
 </section>
+<script src="{{ '/assets/js/exhibition.js' | url }}" defer></script>

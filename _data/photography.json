@@ -1,146 +1,216 @@
-{
-  "toy": [
-    {
-      "title": "Hopping by a rose",
-      "image": "/assets/images/hopping.jpeg",
-      "caption": "Grasshopper passing by",
-      "year": "2018"
-    },
-    {
-      "title": "The Dark Knight Falls",
-      "image": "/assets/images/thedarkknightfalls.jpg",
-      "caption": "The batman performs his deadliest sin",
-      "year": "2025"
-    },
-    {
-      "title": "Bond",
-      "image": "/assets/images/bond.jpeg",
-      "caption": "The name is Bond. James Bond.",
-      "year": "2025"
-    },
-    {
-      "title": "Introvert",
-      "image": "/assets/images/introvert.jpg",
-      "caption": "A shy flower, yet to bloom fully.",
-      "year": "2025"
-    },
-    {
-      "title": "Coffee Break",
-      "image": "/assets/images/chewbecca.jpeg",
-      "caption": "Even intergalactic travelers need refuels",
-      "year": "2025"
-    },
-    {
-      "title": "Why So Serious?",
-      "image": "/assets/images/whysoserious.jpeg",
-      "caption": "The interrogation scene in The Dark Knight",
-      "year": "2025"
-    },
-    {
-      "title": "Busy bee",
-      "image": "/assets/images/busybee.jpeg",
-      "caption": "A bee taking its share",
-      "year": "2024"
-    },
-    {
-      "title": "Wizard Chess",
-      "image": "/assets/images/wizardschess.jpeg",
-      "caption": "LEGO recreation of a scene from Harry Potter",
-      "year": "2025"
-    },
-    {
-      "title": "Empty Birdhouse",
-      "image": "/assets/images/birdhouse.jpeg",
-      "caption": "Found a birdhouse that felt haunted",
-      "year": "2024"
-    },
-    {
-      "title": "A cup of Coffee",
-      "image": "/assets/images/coffee.jpeg",
-      "caption": "A coffee that I didn't want to drink",
-      "year": "2021"
-    },
-
-    {
-      "title": "Folded Flower",
-      "image": "/assets/images/foldedflower.jpeg",
-      "caption": "An origami flower I folded",
-      "year": "2023"
-    },
-    {
-      "title": "Let us put a smile on that face",
-      "image": "/assets/images/joker.jpg",
-      "caption": "My favourite villain",
-      "year": "2024"
-    },
-
-    {
-      "title": "Bloom",
-      "image": "/assets/images/redflower.jpeg",
-      "caption": "The first time a Dahlia bloomed in my garden",
-      "year": "2020"
-    }
-  ],
-  "regular": [
-    {
-      "title": "Evening Sky",
-      "image": "/assets/images/purplesun.png",
-      "caption": "The sun setting over the Arabian Sea",
-      "year": "2020"
-    },
-    {
-      "title": "Eerie Church",
-      "image": "/assets/images/haunted_church.jpg",
-      "caption": "Ominous weather over an old church",
-      "year": "2025"
-    },
-    {
-      "title": "Snoozing Owl",
-      "image": "/assets/images/lazy_owl.jpg",
-      "caption": "A cute owl taking a nap",
-      "year": "2025"
-    },
-    {
-      "title": "Lost in Ghoom",
-      "image": "/assets/images/lost.png",
-      "caption": "The second highest railyway station in the world",
-      "year": "2019"
-    },
-    {
-      "title": "Pretty Dome",
-      "image": "/assets/images/amesceiling.jpg",
-      "caption": "Stunning Architecture in Ames, Iowa",
-      "year": "2025"
-    },
-    {
-      "title": "A Glass of Wine",
-      "image": "/assets/images/merlot.jpeg",
-      "caption": "A Barrel of Wine in Denver",
-      "year": "2024"
-    },
-    {
-      "title": "A River of Trees",
-      "image": "/assets/images/yosemite.jpeg",
-      "caption": "The Yosemite Valley",
-      "year": "2023"
-    },
-    {
-      "title": "Power",
-      "image": "/assets/images/power.jpg",
-      "caption": "Capitol, DC",
-      "year": "2024"
-    },
-    {
-      "title": "Fall",
-      "image": "/assets/images/fall.jpeg",
-      "caption": "Capitol, DC",
-      "year": "2024"
-    },
-    {
-      "title": "Sunflower Valley",
-      "image": "/assets/images/namchi.jpeg",
-      "caption": "Namchi, Sikkim, India",
-      "year": "2019"
-    }
-  ]
-}
+[
+  {
+    "id": "urban",
+    "name": "Urban",
+    "photos": [
+      {
+        "title": "Lost in Ghoom",
+        "name": "lost",
+        "width": 1432,
+        "height": 804,
+        "small": 900,
+        "large": 1432
+      },
+      {
+        "title": "Eerie Church",
+        "name": "haunted_church",
+        "width": 2048,
+        "height": 1365,
+        "small": 900,
+        "large": 2000
+      },
+      {
+        "title": "Pretty Dome",
+        "name": "amesceiling",
+        "width": 2789,
+        "height": 2789,
+        "small": 900,
+        "large": 2000
+      },
+      {
+        "title": "Power",
+        "name": "power",
+        "width": 1618,
+        "height": 1617,
+        "small": 900,
+        "large": 1618
+      }
+    ]
+  },
+  {
+    "id": "landscapes",
+    "name": "Landscapes",
+    "photos": [
+      {
+        "title": "A River of Trees",
+        "name": "yosemite",
+        "width": 701,
+        "height": 701,
+        "small": 701,
+        "large": 701
+      },
+      {
+        "title": "Sunflower Valley",
+        "name": "namchi",
+        "width": 1206,
+        "height": 818,
+        "small": 900,
+        "large": 1206
+      },
+      {
+        "title": "Evening Sky",
+        "name": "purplesun",
+        "width": 1432,
+        "height": 748,
+        "small": 900,
+        "large": 1432
+      },
+      {
+        "title": "Fall",
+        "name": "fall",
+        "width": 1536,
+        "height": 2048,
+        "small": 900,
+        "large": 1536
+      }
+    ]
+  },
+  {
+    "id": "nature",
+    "name": "Nature",
+    "photos": [
+      {
+        "title": "Snoozing Owl",
+        "name": "lazy_owl",
+        "width": 2048,
+        "height": 2048,
+        "small": 900,
+        "large": 2000
+      },
+      {
+        "title": "Busy bee",
+        "name": "busybee",
+        "width": 1449,
+        "height": 1449,
+        "small": 900,
+        "large": 1449
+      },
+      {
+        "title": "Hopping by a rose",
+        "name": "hopping",
+        "width": 1122,
+        "height": 657,
+        "small": 900,
+        "large": 1122
+      },
+      {
+        "title": "Introvert",
+        "name": "introvert",
+        "width": 1474,
+        "height": 1442,
+        "small": 900,
+        "large": 1474
+      },
+      {
+        "title": "Bloom",
+        "name": "redflower",
+        "width": 1206,
+        "height": 1055,
+        "small": 900,
+        "large": 1206
+      }
+    ]
+  },
+  {
+    "id": "still-life",
+    "name": "Still Life",
+    "photos": [
+      {
+        "title": "A cup of Coffee",
+        "name": "coffee",
+        "width": 934,
+        "height": 935,
+        "small": 900,
+        "large": 934
+      },
+      {
+        "title": "A Glass of Wine",
+        "name": "merlot",
+        "width": 1772,
+        "height": 1772,
+        "small": 900,
+        "large": 1772
+      },
+      {
+        "title": "Folded Flower",
+        "name": "foldedflower",
+        "width": 1488,
+        "height": 1488,
+        "small": 900,
+        "large": 1488
+      },
+      {
+        "title": "Empty Birdhouse",
+        "name": "birdhouse",
+        "width": 3064,
+        "height": 3064,
+        "small": 900,
+        "large": 2000
+      }
+    ]
+  },
+  {
+    "id": "toy-photography",
+    "name": "Toy Photography",
+    "photos": [
+      {
+        "title": "Wizard Chess",
+        "name": "wizardschess",
+        "width": 3892,
+        "height": 3892,
+        "small": 900,
+        "large": 2000
+      },
+      {
+        "title": "Coffee Break",
+        "name": "chewbecca",
+        "width": 886,
+        "height": 886,
+        "small": 886,
+        "large": 886
+      },
+      {
+        "title": "Bond",
+        "name": "bond",
+        "width": 1182,
+        "height": 665,
+        "small": 900,
+        "large": 1182
+      },
+      {
+        "title": "Why So Serious?",
+        "name": "whysoserious",
+        "width": 2048,
+        "height": 1536,
+        "small": 900,
+        "large": 2000
+      },
+      {
+        "title": "Let us put a smile on that face",
+        "name": "joker",
+        "width": 1796,
+        "height": 1798,
+        "small": 900,
+        "large": 1796
+      },
+      {
+        "title": "The Dark Knight Falls",
+        "name": "thedarkknightfalls",
+        "width": 976,
+        "height": 976,
+        "small": 900,
+        "large": 976
+      }
+    ]
+  }
+]
