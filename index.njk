@@ -1,27 +1,28 @@
 ---
-title: "Pravan Omprakash"
-layout: "base.njk"
-description: "The creative notebook of Pravan Omprakash—photography, sketches, writing, and animation."
+title: Pravan Omprakash
+seoTitle: Art, Writing & Photography
+layout: base.njk
+description: "Pravan Omprakash’s portfolio of illustrations, poetry, fiction and photography, including the Dashavatar series and Words of a Thinkaholic."
+image: /assets/art/toon/03.webp
+imageAlt: Pale blue jellyfish with trailing red tentacles
 ---
-
-<section class="home-hero" style="--hero-image: url('{{ '/assets/images/landing_pagev2.jpeg' | url }}')">
-  <div class="home-wash" aria-hidden="true"></div>
-  <div class="home-content">
-    <p class="eyebrow">Creative notebook · Est. whenever inspiration strikes</p>
-    <h1>Pravan<br><em>Omprakash</em></h1>
-    <p id="tagline" class="tagline" aria-label="Scribbles, words, frames, and motion">Scribbles <span>•</span> Words <span>•</span> Frames <span>•</span> Motion</p>
-    <p class="home-intro">A scientist’s collection of images, observations, unfinished thoughts, and tiny worlds built after hours.</p>
-
-    <nav class="portal-grid" aria-label="Explore the creative notebook">
-      <a href="{{ '/sketchbook/' | url }}"><span>01</span><strong>Sketchbook</strong><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-      <a href="{{ '/writing/' | url }}"><span>02</span><strong>Writing</strong><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-      <a href="{{ '/photography/' | url }}"><span>03</span><strong>Photography</strong><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-      <a href="{{ '/about/' | url }}"><span>04</span><strong>About</strong><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-    </nav>
-
-    <a class="research-bridge" href="https://pravanop.github.io/pravan-professional-website/" target="_blank" rel="noopener">
-      Looking for my research? Visit the professional portfolio
-      <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+<section class="folio" aria-labelledby="artist">
+  <header class="signature">
+    <h1 id="artist">Pravan <em>Omprakash</em></h1>
+    <p>Artist, writer &amp; photographer</p>
+  </header>
+  <div class="triptych">
+    <a href="{{ '/sketchbook/' | url }}">
+      <div><img src="{{ '/assets/art/toon/03.webp' | url }}" alt="A Smack of Jellyfish"></div>
+      <h2>Sketchbook <span aria-hidden="true">↗</span></h2>
+    </a>
+    <a href="{{ '/writing/' | url }}">
+      <div class="folio-book"><img src="{{ '/assets/images/thinkaholic.webp' | url }}" alt="Words of a Thinkaholic, a poetry collection"></div>
+      <h2>Writing <span aria-hidden="true">↗</span></h2>
+    </a>
+    <a href="{{ '/photography/' | url }}">
+      <div><img src="{{ '/assets/art/photos/lazy_owl-900.webp' | url }}" alt="A sleeping owl nestled against a tree"></div>
+      <h2>Photography <span aria-hidden="true">↗</span></h2>
     </a>
   </div>
 </section>

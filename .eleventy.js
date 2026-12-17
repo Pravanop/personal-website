@@ -21,7 +21,11 @@ module.exports = function (eleventyConfig) {
   // Add a date filter for readable post dates
   eleventyConfig.addNunjucksGlobal("now", new Date());
   eleventyConfig.addNunjucksFilter("date", function (dateObj, format = "MMMM d, yyyy") {
-    return DateTime.fromJSDate(dateObj, { zone: "utc" }).toFormat(format);
+    const date = typeof dateObj === "string"
+      ? DateTime.fromISO(dateObj, { zone: "utc" })
+      : DateTime.fromJSDate(dateObj, { zone: "utc" });
+    if (!date.isValid) throw new Error("Invalid date: " + dateObj);
+    return date.toFormat(format);
   });
 
   // Watch for file changes in the output

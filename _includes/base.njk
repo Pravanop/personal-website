@@ -17,25 +17,23 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | url }}">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | url }}">
 </head>
 <body class="{% if title == 'Pravan Omprakash' %}home-body{% else %}page-body{% endif %}">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  {% if title != 'Pravan Omprakash' %}
   <header class="site-header">
     <a href="{{ '/' | url }}" class="site-logo" aria-label="Pravan Omprakash, home">
       <span class="logo-mark" aria-hidden="true">PO</span>
-      <span>Pravan Omprakash</span>
+      {% if page.url != '/' %}<span>Pravan Omprakash</span>{% endif %}
     </a>
     <nav class="header-nav" aria-label="Primary navigation">
       <a href="{{ '/sketchbook/' | url }}">Sketchbook</a>
       <a href="{{ '/writing/' | url }}">Writing</a>
       <a href="{{ '/photography/' | url }}">Photography</a>
       <a href="{{ '/about/' | url }}">About</a>
-      <a class="professional-link" href="https://pravanop.github.io/pravan-professional-website/" target="_blank" rel="noopener">Research <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
     </nav>
   </header>
-  {% endif %}
 
   <main id="main-content">
     {{ content | safe }}

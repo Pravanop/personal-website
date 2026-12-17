@@ -1,59 +1,42 @@
 ---
-title: "Writing"
-layout: "base.njk"
-description: "Essays, poems, reflections, and published writing by Pravan Omprakash."
-pagination:
-  data: collections.posts
-  size: 10
-  addAllPagesToCollections: true
-  alias: posts
+title: Writing
+layout: base.njk
+description: "Poetry, short fiction, essays and book reflections by Pravan Omprakash, author of Words of a Thinkaholic."
 ---
-
-<section class="page-shell writing-page">
-  <header class="page-intro">
-    <p class="eyebrow">Writing</p>
-    <h1>Notes from a mind that <em>wanders.</em></h1>
-    <p>Essays, stories, poems, cricket, books, and the occasional attempt to make sense of things.</p>
-  </header>
-
-  {% if publications %}
-  <section class="published-work" aria-labelledby="published-heading">
-    <div class="section-heading">
-      <p class="eyebrow">Elsewhere</p>
-      <h2 id="published-heading">Published work</h2>
-    </div>
-    <div class="published-list">
-      {% for item in publications | reverse %}
-      <a href="{{ item.link }}" target="_blank" rel="noopener">
-        <span><strong>{{ item.title }}</strong><small>{{ item.place }} · {{ item.date | date("MMMM d, yyyy") }}</small></span>
-        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+<div class="words">
+  <section class="posts" aria-label="Blog posts" aria-roledescription="carousel">
+    <header class="shelf-heading">
+      <h1>Writing</h1>
+      <div class="shelf-controls" hidden>
+        <output aria-live="polite"></output>
+        <button type="button" aria-label="Previous post">←</button>
+        <button type="button" aria-label="Next post">→</button>
+      </div>
+    </header>
+    <div class="shelf" tabindex="0" aria-label="Browse posts">
+      {% for post in collections.posts | reverse %}
+      <a class="entry" href="{{ post.url | url }}">
+        <img src="{{ post.data.image | url }}" alt="" {% if loop.index > 2 %}loading="lazy"{% endif %}>
+        <div>
+          <time datetime="{{ post.date | date('yyyy-MM-dd') }}">{{ post.date | date("d MMM yyyy") }}</time>
+          <h2>{{ post.data.title | escape }}</h2>
+          <p>{{ post.data.description | escape }}</p>
+          <span>Read <b aria-hidden="true">↗</b></span>
+        </div>
       </a>
       {% endfor %}
     </div>
   </section>
-  {% endif %}
-
-  <section class="journal-section" aria-labelledby="journal-heading">
-    <div class="section-heading">
-      <p class="eyebrow">From the notebook</p>
-      <h2 id="journal-heading">Journal</h2>
+  <section class="credits" aria-labelledby="published-heading">
+    <h2 id="published-heading">Published work</h2>
+    {% for item in publications %}
+    <div class="credit">
+      <small>{{ item.kind }}</small>
+      {% if item.link %}<a href="{{ item.link | escape }}" target="_blank" rel="noopener">{{ item.title | escape }} ↗</a>
+      {% else %}<span>{{ item.title | escape }}</span>{% endif %}
+      {% if item.date %}<div>{{ item.place }} · <time datetime="{{ item.date }}">{{ item.date | date("MMMM d, yyyy") }}</time></div>{% endif %}
     </div>
-    <div class="journal-grid">
-      {% for post in posts | reverse %}
-      <article class="journal-card">
-        {% if post.data.image %}
-        <a class="journal-image" href="{{ post.url | url }}" tabindex="-1">
-          <img src="{{ post.data.image | url }}" alt="" loading="lazy">
-        </a>
-        {% endif %}
-        <div class="journal-copy">
-          <time datetime="{{ post.date | date('yyyy-MM-dd') }}">{{ post.date | date("MMMM d, yyyy") }}</time>
-          <h3><a href="{{ post.url | url }}">{{ post.data.title }}</a></h3>
-          <p>{{ post.data.description }}</p>
-          <a class="read-link" href="{{ post.url | url }}">Read the piece <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
+    {% endfor %}
   </section>
-</section>
+</div>
+<script src="{{ '/assets/js/writing.js' | url }}" defer></script>
