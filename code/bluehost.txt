@@ -1,0 +1,16 @@
+Push main to publish the creative portfolio. GitHub Actions builds Eleventy,
+checks linked files and publishes the ZIP and checksum to bluehost-build.
+Bluehost checks every five minutes. The two generated branches are replaced
+on publication. Never edit bluehost-build or gh-pages by hand.
+The previous portfolio paths redirect after a successful HTTPS gallery check.
+Run the workflow again after certificate issuance if that check was skipped.
+
+Test with npm ci and npm run build:bluehost in a fresh checkout.
+Update the gallery data locally before pushing plaque or artwork changes.
+Commit the price workbook for price changes. Keep print originals private.
+
+The hosting account runs a private copy of code/portfolio-sync.php from its
+home directory. Reinstall that copy manually if changing the updater.
+Check portfolio-sync.log and portfolio-revision there for deployment status.
+Files removed from the package remain on the server until manually retired.
+For rollback revert the source change on main and push again.

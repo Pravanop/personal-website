@@ -5,6 +5,7 @@ module.exports = function (eleventyConfig) {
   // Keep generated output and working documents out of Eleventy's input graph.
   eleventyConfig.ignores.add("_site/**");
   eleventyConfig.ignores.add("posts_docx/**");
+  eleventyConfig.ignores.add("deploy-redirects/**");
 
   eleventyConfig.ignores.add(".gallery-preview/**");
 
@@ -18,12 +19,10 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("assets/art");
   eleventyConfig.addPassthroughCopy("assets/js");
 
-  if (process.env.PRINT_PREVIEW === "1") {
-    eleventyConfig.addPassthroughCopy({
-      "_includes/prints.css": "assets/css/prints.css",
-      "_includes/prints.js": "assets/js/prints.js",
-    });
-  }
+  eleventyConfig.addPassthroughCopy({
+    "_includes/prints.css": "assets/css/prints.css",
+    "_includes/prints.js": "assets/js/prints.js",
+  });
 
   // Add a date filter for readable post dates
   eleventyConfig.addNunjucksGlobal("now", new Date());

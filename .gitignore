@@ -2,3 +2,8 @@ assets/images/sketchbook/
 Gallery Plaques.docx
 ~$*.docx
 .gallery-preview/
+
+portfolio.zip
+portfolio.sha256
+deploy-redirects/
+deploy-package/

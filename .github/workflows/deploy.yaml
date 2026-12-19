@@ -1,30 +1,47 @@
-name: Deploy Eleventy to GitHub Pages
+name: Publish creative portfolio
 on:
   push:
-    branches: [ main ]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: portfolio-production
+  cancel-in-progress: false
 
 jobs:
-  build:
+  publish:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
         with:
-          node-version: 20
-
-      - name: Install dependencies
-        run: npm install
-
-      - name: Build Eleventy
-        run: npx @11ty/eleventy
-
-      - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v3
+          ref: main
+      - uses: actions/setup-node@v4
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./_site
-          publish_branch: gh-pages
-          
+          node-version: 22
+      - run: npm ci
+      - run: npm run build:bluehost
+      - name: Publish static files for Bluehost
+        shell: bash
+        run: |
+          set -eu
+          mkdir deploy-package
+          mv portfolio.zip portfolio.sha256 deploy-package/
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          publish() {
+            export GIT_INDEX_FILE="$RUNNER_TEMP/$2.index"
+            git read-tree --empty
+            git add -f -- "$1/"
+            tree=$(git write-tree --prefix="$1/")
+            revision=$(git commit-tree "$tree" -m "Publish $(git rev-parse HEAD)")
+            git push origin "+$revision:refs/heads/$2"
+          }
+          publish deploy-package bluehost-build
+          if curl -fsS --max-time 20 https://pravanomprakash.org/sketchbook/ -o "$RUNNER_TEMP/gallery" &&
+              grep -q 'data-prices=' "$RUNNER_TEMP/gallery"; then
+            publish deploy-redirects gh-pages
+          else
+            echo "::warning::Keeping previous Pages content until the secure gallery is available."
+          fi

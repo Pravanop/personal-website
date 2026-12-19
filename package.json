@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "build": "eleventy",
-    "preview:prints": "PRINT_PREVIEW=1 eleventy --serve --port=8347 --output=.gallery-preview",
+    "build:bluehost": "eleventy --output=.gallery-preview && python3 code/package_site.py",
+    "preview:prints": "eleventy --serve --port=8347 --output=.gallery-preview",
     "gallery": "python3 code/gallery.py && eleventy --serve --output=.gallery-preview",
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "eleventy --serve"
