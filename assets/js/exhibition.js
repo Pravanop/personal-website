@@ -40,7 +40,7 @@
   previous.onclick = () => show(index - 1);
   next.onclick = () => show(index + 1);
   document.addEventListener('keydown', event => {
-    if (!dialog.hidden || event.altKey || event.metaKey || event.ctrlKey) return;
+    if (!dialog.hidden || document.querySelector("dialog[open]") || event.altKey || event.metaKey || event.ctrlKey) return;
     if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
     event.preventDefault();
     const onFrame = room.contains(document.activeElement);

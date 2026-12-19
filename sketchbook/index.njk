@@ -3,10 +3,15 @@ title: Sketchbook
 layout: base.njk
 description: "Explore Pravan Omprakash’s art collections, from Dashavatar and Japanese-inspired illustrations to cartoons, portraits and traditional art."
 ---
-<link rel="stylesheet" href="{{ '/assets/css/exhibition.css' | url }}">
+<link rel="stylesheet" href="{{ '/assets/css/exhibition.css' | url }}?v=2">
 <section class="exhibition" aria-labelledby="art-title">
   <header class="art-index">
-    <h1 id="art-title">Sketchbook</h1>
+    <div>
+      <h1 id="art-title">Sketchbook</h1>
+      {% if prints.enabled %}
+      <p class="art-availability">Art prints available for purchase. <a href="mailto:pravanop@gmail.com?subject=Art%20commission%20enquiry">Enquire about a commission <span aria-hidden="true">↗</span></a></p>
+      {% endif %}
+    </div>
     <nav aria-label="Art collections">
       {% for group in sketchbook %}
       <a href="#{{ group.id }}">{{ group.name }}</a>

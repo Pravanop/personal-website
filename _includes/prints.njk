@@ -1,0 +1,50 @@
+<template id="print-list">
+  {% for group in sketchbook %}
+    {% for art in group.works %}
+      {% set key = group.id + "/" + art.number %}
+      {% if prints.offers[key] %}
+      <span data-key="{{ key }}" data-src="{{ art.image | url }}" data-prices="{{ prints.offers[key] | dump | escape }}">{{ art.title | escape }}</span>
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+</template>
+<dialog id="print-detail" class="print-panel" aria-labelledby="print-title">
+  <button class="print-close" aria-label="Close print details">×</button>
+  <div class="print-layout">
+    <button id="print-preview" aria-label="Enlarge artwork"><img alt=""><span>⤢ &nbsp; Enlarge</span></button>
+    <section>
+      <small id="print-series"></small>
+      <h2 id="print-title"></h2>
+      <p id="print-caption"></p>
+      <label class="print-region">Deliver to
+        <select id="print-market"><option value="IN">India · INR</option><option value="INT">International · USD</option></select>
+      </label>
+      <div class="print-row"><strong>Print size</strong><span id="print-measure"></span></div>
+      <div id="print-sizes" role="group" aria-label="Print size"></div>
+      <div class="print-row"><span id="print-material"></span><strong id="print-price"></strong></div>
+      <div class="print-row">
+        <div class="print-step"><button aria-label="Decrease quantity">−</button><output>1</output><button aria-label="Increase quantity">+</button></div>
+        <button class="print-action" id="print-add">Add to bag</button>
+      </div>
+      <p class="print-note">I’ll confirm availability and shipping before payment.</p>
+      <div class="print-contact">Enquire via <a id="ask-wa" target="_blank" rel="noreferrer">WhatsApp ↗</a> or <a id="ask-email">email ↗</a></div>
+    </section>
+  </div>
+</dialog>
+<dialog id="print-bag" class="print-panel" aria-labelledby="bag-title">
+  <button class="print-close" aria-label="Close bag">×</button>
+  <small id="bag-region"></small>
+  <h2 id="bag-title">Your bag</h2>
+  <div id="bag-items"></div>
+  <form id="bag-request">
+    <div class="print-row"><strong>Subtotal</strong><strong id="bag-total" aria-live="polite"></strong></div>
+    <p class="print-note">All prints are unframed. I’ll confirm availability, shipping and the final price before you pay.</p>
+    <label>City<input name="city" autocomplete="address-level2" required maxlength="80"></label>
+    <label id="bag-country">Country<input name="country" autocomplete="country-name" required maxlength="80"></label>
+    <label>Postal code (if applicable)<input name="postal" autocomplete="postal-code" maxlength="16"></label>
+    <button class="print-action" value="wa">Request via WhatsApp ↗</button>
+    <button class="print-link" value="email">Request via email ↗</button>
+  </form>
+  <button class="print-link" id="bag-back">Continue browsing</button>
+</dialog>
+<script defer src="{{ '/assets/js/prints.js' | url }}"></script>

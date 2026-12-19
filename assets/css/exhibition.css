@@ -20,6 +20,18 @@
 .art-index nav, .art-controls { display:flex; align-items:center; flex-wrap:wrap; gap: 6px 24px; }
 .art-index a { font: 500 .9rem/2 var(--sans); color: #d1cbc3; border-bottom: 2px solid transparent; }
 .art-index a:is(:hover,[aria-current]) { color: white; border-color: #e7bc87; }
+.art-availability {
+  margin: 6px 0 0;
+  color: #ded7cd;
+  font: 400 .86rem/1.6 var(--sans);
+}
+.art-availability a {
+  font: inherit;
+  font-weight: 500;
+  color: #f1c995;
+  white-space: nowrap;
+  border-bottom: 1px solid #e7bc8770;
+}
 .room { scroll-margin-top: 180px; }
 .piece {
   display: grid;

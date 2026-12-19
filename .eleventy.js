@@ -18,6 +18,13 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("assets/art");
   eleventyConfig.addPassthroughCopy("assets/js");
 
+  if (process.env.PRINT_PREVIEW === "1") {
+    eleventyConfig.addPassthroughCopy({
+      "_includes/prints.css": "assets/css/prints.css",
+      "_includes/prints.js": "assets/js/prints.js",
+    });
+  }
+
   // Add a date filter for readable post dates
   eleventyConfig.addNunjucksGlobal("now", new Date());
   eleventyConfig.addNunjucksFilter("date", function (dateObj, format = "MMMM d, yyyy") {

@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | url }}">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | url }}">
+  {% if prints.enabled %}<link rel="stylesheet" href="{{ '/assets/css/prints.css' | url }}">{% endif %}
 </head>
 <body class="{% if title == 'Pravan Omprakash' %}home-body{% else %}page-body{% endif %}">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -32,6 +33,12 @@
       <a href="{{ '/writing/' | url }}">Writing</a>
       <a href="{{ '/photography/' | url }}">Photography</a>
       <a href="{{ '/about/' | url }}">About</a>
+      {% if prints.enabled %}
+      <button id="open-bag" hidden aria-label="Open print bag">
+        <svg width="21" height="23" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 8h16l1.5 15h-19zM8 11V6a4 4 0 0 1 8 0v5"/></svg>
+        <span>0</span>
+      </button>
+      {% endif %}
     </nav>
   </header>
 
@@ -73,16 +80,20 @@
       lightboxTrigger?.focus();
     }
 
+    function openLightbox(button) {
+      const image = button.querySelector('img');
+      lightboxTrigger = button;
+      lightboxImage.src = image.src;
+      lightboxImage.alt = image.alt;
+      lightboxCaption.textContent = button.dataset.caption || image.alt;
+      lightbox.hidden = false;
+      document.body.classList.add('lightbox-open');
+      lightboxClose.focus();
+    }
+
     document.querySelectorAll('.gallery-trigger').forEach(button => {
-      button.addEventListener('click', () => {
-        const image = button.querySelector('img');
-        lightboxTrigger = button;
-        lightboxImage.src = image.src;
-        lightboxImage.alt = image.alt;
-        lightboxCaption.textContent = button.dataset.caption || image.alt;
-        lightbox.hidden = false;
-        document.body.classList.add('lightbox-open');
-        lightboxClose.focus();
+      button.addEventListener('click', event => {
+        if (!event.defaultPrevented) openLightbox(button);
       });
     });
 
@@ -94,5 +105,6 @@
       if (event.key === 'Escape') closeLightbox();
     });
   </script>
+  {% if prints.enabled %}{% include "prints.njk" %}{% endif %}
 </body>
 </html>
